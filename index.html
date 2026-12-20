@@ -21,20 +21,29 @@
       p {
         font-weight: bold;
       }
+      video {
+        display: block;
+        margin: 20px auto; /* Centers the video horizontally and adds space above/below */
+        max-width: 100%;   /* Keeps it from overflowing on smaller screens */
+      }
     </style>
   </head>
   <body>
     <img src="images/usertile3.png">
     <p>rino65vc</p>
     <p>im learning html</p>
-    <p> "living so italian" </p>
-  <audio controls> 
-  <source src="images/italian.mp3">
-  </audio>
-  <a href="https://www.gavriil.ca/" target="_blank">gavriil's website
+    <p>"living so italian"</p>
+    
+    <audio controls> 
+      <source src="images/italian.mp3">
+    </audio>
+    
+    <br>
+    <a href="https://www.gavriil.ca/" target="_blank">gavriil's website</a>
+    
     <video width="640" height="360" controls poster="thumbnail.jpg">
-    <source src="aripaneja.mp4" type="video/mp4"> 
-    You have a crap browser which doesn't support the video tag or MP4
+      <source src="aripaneja.mp4" type="video/mp4"> 
+      You have a crap browser which doesn't support the video tag or MP4
     </video>
   </body>
 </html>
